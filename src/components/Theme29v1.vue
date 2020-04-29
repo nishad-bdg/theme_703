@@ -517,7 +517,7 @@ span {
 .hold_theme_29v1 {
   width: 100%;
   height: 100vh;
-  background: #fff;
+  background: linear-gradient(125.55deg, #ffffff 10.06%, #ffffff 75.33%);
   color: #000;
   overflow-x: hidden;
 }
@@ -528,17 +528,25 @@ span {
   margin: 0 auto;
   position: relative;
   background: $secondary-color;
+
+  @media (max-width: 576.98px) {
+    padding-bottom: 3rem;
+  }
 }
 
 .hold_profile_wrapper {
-  min-height: 450px;
+  min-height: 400px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   width: 95%;
   margin: 0 auto;
   padding: 5rem 0;
+  padding-top: 0;
   position: relative;
+  @media (max-width: 991.98px) {
+    padding-top: 3rem;
+  }
 
   .piramid_pattern {
     position: absolute;
@@ -546,6 +554,12 @@ span {
     left: 50%;
     width: 80px;
     opacity: 0.5;
+
+    @media (max-width: 991.98px) {
+      right: -46px;
+      left: inherit;
+      width: 100px;
+    }
   }
 
   .cylindar_pattern {
@@ -731,6 +745,10 @@ span {
     width: 10%;
     max-width: 120px;
     min-width: 70px;
+
+    @media (max-width: 576.98px) {
+      top: -47px;
+    }
     img {
       width: 100%;
     }
@@ -742,6 +760,10 @@ span {
   margin: 0 auto;
   margin-bottom: 2rem;
   margin-top: 6rem;
+
+  @media (max-width: 576.98px) {
+    margin-top: 3rem;
+  }
 }
 
 .work_wrapper {
@@ -752,8 +774,10 @@ span {
 
 .portfolio_img {
   padding-bottom: 30px;
+  // box-shadow: 0px 15px 30px rgba(113, 130, 224, 0.19);
   img {
     box-shadow: 0px 15px 30px rgba(113, 130, 224, 0.19);
+    border-radius: 36px;
   }
 }
 
